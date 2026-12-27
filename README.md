@@ -1,1 +1,1 @@
-# calculatrice--c
+Ce projet est une calculatrice simple en langage C, réalisée dans le cadre du TP Git & GitHub. Elle permet d'effectuer une opération entre deux nombres.
